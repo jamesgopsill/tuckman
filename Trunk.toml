@@ -1,0 +1,3 @@
+[build]
+target = "webapp/index.html"
+public_url = "/tuckman/"
